@@ -1,0 +1,12 @@
+.DS_Store
+*.app
+
+# 防止误提交真实密码：默认忽略所有 CSV 和人工清单，只放行虚构样例
+*.csv
+*.CSV
+人工清单*.txt
+*.noindex/
+!虚构测试数据/虚构-Chrome密码.csv
+!虚构测试数据/虚构-iCloud密码.csv
+!虚构测试数据/虚构-损坏文件.csv
+!虚构测试数据/虚构-试导入Apple.csv

@@ -1,0 +1,23 @@
+name,url,username,password,note
+same.example,https://same.example/login,lin@example.com,Fake-Same-001,
+shop.example,https://shop.example/account,lin@example.com,"Fake,Comma""Quote-002",会员号 0001（虚构）
+newsite.example,https://newsite.example/,lin_test,Fake-New-003,
+bank.example,https://bank.example/signin,lin@example.com,Fake-Bank-NEW-004,密保问题在纸上（虚构）
+forum.example,https://forum.example/,Lin,Fake-Forum-005,
+case.example,https://case.example/,lin,fakecase-006,
+space.example,https://space.example/,lin,Fake-Space-007 ,
+multi.example,https://multi.example/,work@example.com,Fake-Work-008,
+multi.example,https://multi.example/,home@example.com,Fake-Home-009,
+dup.example,https://dup.example/a,lin,Fake-Dup-010,
+dup.example,https://dup.example/b,lin,Fake-Dup-010,
+inner.example,https://inner.example/old,lin,Fake-Inner-OLD-011,
+inner.example,https://inner.example/new,lin,Fake-Inner-NEW-012,
+www.travel.example,https://www.travel.example/,lin@example.com,Fake-Travel-013,
+Fake Android App,android://FAKEHASH==@com.fakeapp.example/,lin,Fake-Android-014,
+empty.example,https://empty.example/,lin,,
+nouser.example,https://nouser.example/,,Fake-NoUser-016,
+multiline.example,https://multiline.example/,lin,"Fake-第一行
+第二行-017",
+emoji.example,https://emoji.example/,林测试,虚构密码🔐é-018,
+notes.example,https://notes.example/,lin,Fake-Notes-019,只在 Chrome 中的备注（虚构）
+broken.example,https://broken.example/,lin

@@ -1,0 +1,12 @@
+Title,URL,Username,Password,Notes,OTPAuth
+same.example,https://same.example/,lin@example.com,Fake-Same-001,,
+bank.example,https://bank.example/,lin@example.com,Fake-Bank-OLD-004,,
+forum.example,https://forum.example/,lin,Fake-Forum-005,,
+case.example,https://case.example/,lin,FakeCase-006,,
+space.example,https://space.example/,lin,Fake-Space-007,,
+multi.example,https://multi.example/,family@example.com,Fake-Family-021,,
+travel.example,https://travel.example/,lin@example.com,Fake-Travel-OLD-022,,
+apple-only.example,https://apple-only.example/,lin,Fake-AppleOnly-023,,otpauth://totp/fake?secret=FAKEFAKEFAKEFAKE
+notes.example,https://notes.example/,lin,Fake-Notes-019,,
+icloud-dup.example,https://icloud-dup.example/,lin,Fake-iCloudDup-024,,
+icloud-dup.example,https://icloud-dup.example/,lin,Fake-iCloudDup-024,,
