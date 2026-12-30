@@ -37,6 +37,23 @@ codesign -d --entitlements - 密码合并助手.app
 
 See the [security notes](文档/3-安全审计说明.md) (in Chinese) for details, including **what the app cannot guarantee**. For example, macOS and Swift offer no way to guarantee that passwords are fully erased from memory.
 
+## Download
+
+If you don't want to build it yourself, get `PasswordMerge-1.1-arm64.zip` from [Releases](https://github.com/Hsu9ar/chrome-icloud-password-merge/releases/latest). It contains the app, the Chinese guide and the fictional sample data. You need an Apple silicon Mac and macOS 15 or later.
+
+The app is not notarized by Apple, so macOS blocks it the first time you open it:
+
+1. Double-click the app once. When the warning appears, click Done, not Move to Trash.
+2. Open System Settings > Privacy & Security, scroll down to the message about this app, and click Open Anyway.
+
+Only do this if you downloaded the file from this project's Releases page and its checksum matches. If you'd rather not, build from source.
+
+```bash
+shasum -a 256 ~/Downloads/PasswordMerge-1.1-arm64.zip
+```
+
+The result should match the SHA-256 on the release page.
+
 ## Build
 
 You need an Apple silicon Mac, macOS 15 or later, and Apple's Command Line Tools (`xcode-select --install`).
@@ -70,7 +87,7 @@ You can try the app first with the [fictional sample data](虚构测试数据/).
 - Apple's CSV import [doesn't replace existing passwords](https://support.apple.com/guide/passwords/mchl2f1a184c/mac), so accounts set to "use Chrome" must be updated by hand
 - The exported file was not tested against a real Apple Passwords library during development, so do the trial import first
 - Passkeys, "Sign in with Google / Apple" and credit cards can't be migrated
-- The app is not notarized by Apple
+- The app is not notarized by Apple, so you have to allow it manually the first time
 
 The [test results](文档/2-测试结果.md) (in Chinese) list what was and wasn't tested.
 
