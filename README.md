@@ -35,6 +35,23 @@ codesign -d --entitlements - 密码合并助手.app
 
 细节和**无法保证的事项**见[安全审计说明](文档/3-安全审计说明.md)。
 
+## 下载
+
+不想自己构建的话，可以到 [Releases](https://github.com/Hsu9ar/chrome-icloud-password-merge/releases/latest) 下载 `PasswordMerge-1.1-arm64.zip`，里面有应用、使用指南和虚构测试数据。需要 Apple Silicon Mac 和 macOS 15 或更高版本。
+
+应用没有 Apple 公证，第一次打开时 macOS 会拦下它：
+
+1. 双击一次应用，看到提示后点“完成”，不要移到废纸篓。
+2. 打开“系统设置 → 隐私与安全性”，在页面下方找到这个应用，点“仍要打开”。
+
+只有从本项目的 Releases 页面下载，并且核对过下面的校验值时，才建议这样做。介意的话，请从源代码构建。
+
+```bash
+shasum -a 256 ~/Downloads/PasswordMerge-1.1-arm64.zip
+```
+
+结果应与 Release 页面上写的 SHA-256 一致。
+
 ## 构建
 
 需要 Apple Silicon Mac、macOS 15 或更高版本，以及 Apple 命令行工具（`xcode-select --install`）。
@@ -53,7 +70,7 @@ cd chrome-icloud-password-merge && ./源代码/build.sh
 
 ## 使用
 
-1. 下载或克隆项目后，用浏览器打开[使用指南.html](使用指南.html)，按步骤操作。
+1. 下载后，用浏览器打开[使用指南.html](使用指南.html)，按步骤操作。
 2. 可以先用[虚构测试数据](虚构测试数据/)熟悉界面。
 3. 处理真实密码前请断网，并且不要把 CSV 放在 iCloud Drive、Dropbox 等同步文件夹。
 4. 完成后删除所有 CSV，并清空废纸篓。
@@ -64,7 +81,7 @@ cd chrome-icloud-password-merge && ./源代码/build.sh
 - 开发时没有把导出文件导入真实的“密码”App 验证，请先按指南用两个虚构账号试导入
 - 通行密钥、“使用 Google / Apple 登录”、信用卡无法迁移
 - 界面目前只有简体中文
-- 应用没有 Apple 公证
+- 应用没有 Apple 公证，首次打开需要手动允许
 
 测试范围和没有测试的项目见[测试结果](文档/2-测试结果.md)。
 
